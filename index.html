@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 5 - Final Capstone Project</title>
+<link rel="stylesheet" href="style5.css">
+</head>
+<body>
+
+<header>
+    <h1>Final Web Application</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#cart">Cart</a>
+        <a href="#notes">Notes</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle">🌙</button>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+    <h2>Welcome to My Capstone Project</h2>
+    <p>A complete web application built with HTML, CSS and JavaScript.</p>
+</section>
+
+<!-- PRODUCT SECTION -->
+<section id="products">
+    <h2>Product Store</h2>
+
+    <input type="text" id="searchInput" placeholder="Search product..." onkeyup="searchProducts()">
+
+    <select id="categoryFilter" onchange="filterProducts()">
+        <option value="all">All Categories</option>
+        <option value="electronics">Electronics</option>
+        <option value="fashion">Fashion</option>
+    </select>
+
+    <select id="sortFilter" onchange="sortProducts()">
+        <option value="default">Sort By</option>
+        <option value="low">Price Low to High</option>
+        <option value="high">Price High to Low</option>
+    </select>
+
+    <div id="productContainer" class="grid"></div>
+</section>
+
+<!-- CART SECTION -->
+<section id="cart">
+    <h2>Shopping Cart</h2>
+    <ul id="cartList"></ul>
+    <h3 id="totalPrice">Total: $0</h3>
+</section>
+
+<!-- NOTES SECTION -->
+<section id="notes">
+    <h2>Notes / To-Do App</h2>
+    <input type="text" id="noteInput" placeholder="Enter note">
+    <button onclick="addNote()">Add</button>
+    <ul id="noteList"></ul>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+    <h2>Contact Form</h2>
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="message" placeholder="Message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+    <p id="formMessage"></p>
+</section>
+
+<footer>
+    <p>© 2026 Final Capstone Project</p>
+</footer>
+
+<script src="script5.js"></script>
+</body>
+</html>
